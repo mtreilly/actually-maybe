@@ -41,7 +41,8 @@ use `https://actuallymaybe.com/feeds/post-slug.xml` in Substack's Settings →
 Import / Export → Import posts. These feeds are generated automatically for
 published posts, with absolute links and image URLs. Headings, lists, code,
 and footnotes use ordinary HTML; the blog's navigation, scripts, and styling
-are excluded.
+are excluded. Footnote text is included, and footnote links open the original
+blog article.
 
 Substack imports are manual, not an ongoing subscription to the feed. Imported
 posts appear on the Substack website. Sending one by email is a separate step
