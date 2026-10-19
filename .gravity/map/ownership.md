@@ -21,6 +21,7 @@
 | Social artwork | `BaseHead.astro`, SVG masters, asset generation script | Static branded fallback; blog hero images override; PNG/ICO assets committed |
 | Structured data shape | `structured-data.ts` | Page descriptor plus shared identity graph; 404 excluded |
 | Markdown content | Explicit endpoint/builders | Coverage/parity tests enforce intended siblings |
+| Full-content RSS | `post-feed.ts`, RSS endpoints | Shared article rendering and portable HTML; archive plus one-post feeds use public eligibility |
 | Route inventory | Manifest integration | Generated and committed after building |
 | Format choice/status | Accept parser, root middleware | Separate request/runtime boundary |
 | Theme/search/interaction state | Specific DOM scripts and CSS | Static fallback, optional enhancement |

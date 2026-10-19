@@ -34,6 +34,20 @@ Supported types are note, essay, guide, and link. Optional series metadata uses
 The build computes reading time, topic connections, RSS, sitemap, and portable
 representations automatically. No manual related-post metadata is required.
 
+## Import into Substack
+
+`/rss.xml` includes complete rendered articles. To import one article at a time,
+use `https://actuallymaybe.com/feeds/post-slug.xml` in Substack's Settings →
+Import / Export → Import posts. These feeds are generated automatically for
+published posts, with absolute links and image URLs. Headings, lists, code,
+and footnotes use ordinary HTML; the blog's navigation, scripts, and styling
+are excluded.
+
+Substack imports are manual, not an ongoing subscription to the feed. Imported
+posts appear on the Substack website. Sending one by email is a separate step
+in its editor. Check the imported formatting before emailing subscribers.
+Test one post before importing the complete archive from `/rss.xml`.
+
 ## Reading and portable access
 
 Every content page has a Markdown sibling: `/index.md`, `/about.md`, `/contact.md`,

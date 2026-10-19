@@ -1,21 +1,10 @@
-import rss from "@astrojs/rss";
-import { SITE_DESCRIPTION, SITE_TITLE } from "../consts";
+import { createPostFeed } from "../lib/post-feed";
 import { getPublishedPosts } from "../lib/published-posts";
 
-export async function GET() {
+export async function GET(): Promise<Response> {
 	const posts = await getPublishedPosts();
 
-	return rss({
-		title: SITE_TITLE,
-		description: SITE_DESCRIPTION,
-		site: import.meta.env.SITE,
-		items: posts
-			.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-			.map((post) => ({
-				title: post.data.title,
-				pubDate: post.data.pubDate,
-				description: post.data.description,
-				link: `/blog/${post.id}/`,
-			})),
-	});
+	return createPostFeed(
+		posts.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()),
+	);
 }

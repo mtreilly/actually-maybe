@@ -25,9 +25,12 @@
 		"astro": "^5.17.3",
 		"devalue": "^5.5.0",
 		"fuse.js": "^7.1.0",
+		"sanitize-html": "^2.18.1",
 		"sharp": "^0.34.3"
 	},
 	"devDependencies": {
+		"@types/sanitize-html": "^2.16.2",
+		"fast-xml-parser": "^5.11.2",
 		"tsx": "^4.19.2",
 		"typescript": "5.9.3"
 	}
