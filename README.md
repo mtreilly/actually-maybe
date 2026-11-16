@@ -78,9 +78,10 @@ See [knowledge graph usage](docs/knowledge-graph-usage.md) for graph semantics.
 Use the pinned Node major and package manager before working:
 
 ```bash
-nvm use
-pnpm install --frozen-lockfile
-pnpm dev
+mise trust
+mise install
+mise exec -- pnpm install --frozen-lockfile
+mise exec -- pnpm dev
 ```
 
 | Command | Purpose |
