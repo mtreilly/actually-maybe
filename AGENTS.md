@@ -359,8 +359,9 @@ draft: true  # exclude from build
   Both pins track the newest patch, which is what Vercel does.
   `scripts/test-agent-readiness.ts` fails if `.nvmrc` and `engines.node`
   disagree.
-- Run `nvm use` in the repo root to pick up `.nvmrc` (`nvm install` first if the
-  major is missing).
+- Install mise, then run `mise trust` and `mise install` in the repo root.
+  `mise.toml` enables the existing `.nvmrc` and package-manager pins. Use
+  `mise exec -- COMMAND` in automation, or activate mise in your interactive shell.
 - Vercel ships pnpm 10 at most natively, and its Corepack support sits behind an
   experimental flag, so `vercel.json` installs the exact pnpm that wrote
   `pnpm-lock.yaml`: `npm i -g pnpm@12.3.4 && pnpm install --frozen-lockfile`.
